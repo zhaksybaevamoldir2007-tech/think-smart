@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THINK SMART | Ойлан. Тексер. Қорған.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <a href="#home" class="logo">
+        <span class="logo-icon">T.</span>
+        <span>THINK<span class="red">SMART</span></span>
+    </a>
+
+    <nav class="nav" id="nav">
+        <a href="#home">Басты бет</a>
+        <a href="#problems">Мәселелер</a>
+        <a href="#protection">Қорғану жолдары</a>
+        <a href="#quiz">Тест</a>
+        <a href="#about">Жоба туралы</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">СЫНИ ОЙЛАУ • ЦИФРЛЫҚ ҚАУІПСІЗДІК</p>
+
+            <h1>
+                ӘР АҚПАРАТҚА<br>
+                СЕНЕ БЕРМЕ.<br>
+                <span>ОЙЛАН.</span>
+            </h1>
+
+            <p class="hero-description">
+                Манипуляцияны таны. Ақпаратты тексер.
+                Цифрлық әлемдегі қауіптерден қорған.
+                Саналы шешім қабылдауды бүгіннен баста.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#problems" class="btn primary">Зерттеуді бастау ↗</a>
+                <a href="#protection" class="btn secondary">Қалай қорғануға болады?</a>
+            </div>
+
+            <p class="hero-bottom">ОЙЛАН • ТАЛДА • ТЕКСЕР • ҚОРҒАН</p>
+        </div>
+
+        <div class="hero-visual">
+            <div class="circle circle-one"></div>
+            <div class="circle circle-two"></div>
+            <div class="main-circle">
+                <span class="cross">+</span>
+                <h2>THINK<br><span>BEYOND</span></h2>
+                <p>QUESTION EVERYTHING</p>
+            </div>
+            <div class="floating-card top-card">
+                01 / MANIPULATION<br>
+                <strong>DETECTED</strong>
+            </div>
+            <div class="floating-card bottom-card">
+                02 / VERIFY BEFORE<br>
+                <strong>YOU TRUST</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="ticker">
+        <div>
+            СЫНИ ОЙЛАУ ✳ АҚПАРАТТЫ ТЕКСЕРУ ✳
+            ЦИФРЛЫҚ САУАТТЫЛЫҚ ✳ САНАЛЫ ТАҢДАУ ✳
+        </div>
+    </section>
+
+    <section class="section" id="problems">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">01 / БІЛІМ БАЗАСЫ</p>
+                <h2>ҚАУІПТІ <span>ТАНЫ.</span></h2>
+            </div>
+            <p>
+                Манипуляция мен цифрлық қауіптердің түрлерін зертте.
+                Олардың белгілерін анықтап, өзіңді қорғау жолдарын үйрен.
+            </p>
+        </div>
+
+        <div class="search-wrapper">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Іздеу: фишинг, газлайтинг, дипфейк..."
+            >
+        </div>
+
+        <div class="filters" id="filters">
+            <button class="filter active" data-filter="all">Барлығы</button>
+            <button class="filter" data-filter="psych">Психологиялық</button>
+            <button class="filter" data-filter="info">Ақпараттық</button>
+            <button class="filter" data-filter="social">Әлеуметтік</button>
+            <button class="filter" data-filter="cyber">Цифрлық</button>
+            <button class="filter" data-filter="cognitive">Ойлау қателіктері</button>
+        </div>
+
+        <div class="card-grid" id="cardGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>
+            Іздеу бойынша нәтиже табылмады.
+        </p>
+    </section>
+
+    <section class="protection-section" id="protection">
+        <div class="protection-visual">
+            <span class="big-four">04</span>
+            <span class="four-label">ҚАДАМ</span>
+            <p>THINK SMART / CHECKLIST</p>
+        </div>
+
+        <div class="protection-content">
+            <p class="eyebrow">02 / ҚАУІПСІЗДІК ӘДІСІ</p>
+            <h2>ТОҚТА.<br><span>ТЕКСЕР.</span><br>СОДАН КЕЙІН ӘРЕКЕТ ЕТ.</h2>
+
+            <div class="step">
+                <b>01</b>
+                <div>
+                    <h3>Асықпа</h3>
+                    <p>Қорқыныш немесе қуаныш әсерімен бірден шешім қабылдама.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <b>02</b>
+                <div>
+                    <h3>Дереккөзді анықта</h3>
+                    <p>Ақпаратты кім жариялады? Дереккөз сенімді ме?</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <b>03</b>
+                <div>
+                    <h3>Салыстыр</h3>
+                    <p>Бірнеше тәуелсіз дереккөзден ақпаратты тексер.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <b>04</b>
+                <div>
+                    <h3>Қауіпсіз әрекет ет</h3>
+                    <p>Құпиясөзді, SMS-кодты және банк деректерін ешкімге берме.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+        <p class="eyebrow">03 / БІЛІМІҢДІ ТЕКСЕР</p>
+        <h2>СЕН МАНИПУЛЯЦИЯНЫ<br><span>ТАНИ АЛАСЫҢ БА?</span></h2>
+        <p class="quiz-description">
+            Күнделікті өмірде кездесетін жағдайларға жауап беріп көр.
+        </p>
+
+        <div class="quiz-box">
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="questionNumber">СҰРАҚ 01 / 05</p>
+            <h3 id="questionText"></h3>
+            <div id="answers" class="answers"></div>
+
+            <p id="feedback" aria-live="polite"></p>
+            <button class="btn primary" id="nextBtn" disabled>
+                Келесі сұрақ →
+            </button>
+        </div>
+    </section>
+
+    <section class="warning">
+        <div class="warning-symbol">!</div>
+        <div>
+            <p class="eyebrow">ЕСТЕ САҚТА</p>
+            <h2>ШҰҒЫЛ ӘРЕКЕТ ЕТУГЕ ИТЕРМЕЛЕСЕ —<br><span>ТОҚТАП, ТЕКСЕР.</span></h2>
+        </div>
+        <p>
+            Алаяқтар көбіне қорқыныш, асығыстық және үлкен пайда уәдесін
+            пайдаланады. Қысымға берілме.
+        </p>
+    </section>
+
+    <section class="about-section" id="about">
+        <p class="eyebrow">04 / БІЗДІҢ ЖОБА</p>
+        <h2>БІЛІМ — <span>ҚОРҒАНЫС.</span></h2>
+
+        <p class="about-text">
+            THINK SMART — жастардың сыни ойлауын, медиасауаттылығын
+            және цифрлық қауіпсіздік дағдыларын дамытуға арналған
+            білім беру жобасы. Біздің мақсатымыз — ақпаратты саналы
+            бағалауға, манипуляцияны тануға және күнделікті өмірде
+            қауіпсіз шешім қабылдауға көмектесу.
+        </p>
+
+        <div class="about-numbers">
+            <div><b>01</b><span>Ақпаратты талдау</span></div>
+            <div><b>02</b><span>Манипуляцияны тану</span></div>
+            <div><b>03</b><span>Өзіңді қорғау</span></div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <a href="#home" class="logo">
+        <span class="logo-icon">T.</span>
+        <span>THINK<span class="red">SMART</span></span>
+    </a>
+    <p>Сыни ойлау — саналы қоғамның негізі.</p>
+    <small>© 2026 THINK SMART / STUDENT PROJECT</small>
+</footer>
+
+<div class="modal" id="detailModal">
+    <div class="modal-backdrop" data-close></div>
+
+    <div class="modal-content">
+        <button class="modal-close" data-close>×</button>
+        <p class="eyebrow" id="modalCategory"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalIntro" class="modal-intro"></p>
+
+        <div class="detail-block">
+            <h3>Қалай жұмыс істейді?</h3>
+            <p id="modalHow"></p>
+        </div>
+
+        <div class="detail-block">
+            <h3>Қалай тануға болады?</h3>
+            <ul id="modalSigns"></ul>
+        </div>
+
+        <div class="detail-block">
+            <h3>Қалай қорғануға болады?</h3>
+            <ol id="modalSolutions"></ol>
+        </div>
+
+        <div class="detail-block example">
+            <h3>Мысал</h3>
+            <p id="modalExample"></p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
